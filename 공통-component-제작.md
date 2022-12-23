@@ -1,15 +1,9 @@
 # 공통 Component
 
-## 0. Directory
-`src/components/common/`
+## 1. Best Practice
 
-## 1. 선정 이유
 - Best Practice: 슬기 님
 - 여러 page에서 공통적으로 사용되는 component인 `Button`, `Input`, `Modal`을 제작해 재사용성을 높였습니다.
-- `width`, `height` 등의 style 속성과 `onClick` 이벤트 등을 `props`로 넘겨 사용할 수 있어 코드가 간결하고 사용이 효율적입니다.
-- 다음 프로젝트에서도 사용할 수 있도록 design style guide 역할을 합니다.
-
-## 2. Code
 
 ### Button
 
@@ -230,4 +224,10 @@ export default function Modal({ text, close, onClose }) {
   );
 }
 ```
+
+## 2. 선정 이유
+
+- `width`, `height` 등의 style 속성과 `onClick` 이벤트 등을 `props`로 넘겨 사용할 수 있어 코드가 간결하고 사용이 효율적입니다.
+- 다음 프로젝트에서도 사용할 수 있도록 design style guide 역할을 합니다.
+
 
