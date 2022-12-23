@@ -12,17 +12,38 @@
 
 ```
 src
- ┣ Api
+ ┣ api
  ┃ ┣ auth
+ ┃ ┃ ┗ index.js
  ┃ ┣ axios
+ ┃ ┃ ┗ index.js
  ┃ ┗ todo
- ┣ Components
- ┃ ┣ Common
+ ┃ ┃ ┗ index.js
+ ┣ assets
+ ┃ ┗ styles
+ ┃ ┃ ┗ global.js
+ ┣ components
+ ┃ ┣ common
+ ┃ ┃ ┣ Button
+ ┃ ┃ ┃ ┗ index.js
+ ┃ ┃ ┣ Input
+ ┃ ┃ ┃ ┗ index.js
+ ┃ ┃ ┗ Modal
+ ┃ ┃ ┃ ┗ index.js
+ ┃ ┗ todo
+ ┃ ┃ ┗ TodoItem.jsx
+ ┣ pages
+ ┃ ┣ Auth
+ ┃ ┃ ┣ Login
+ ┃ ┃ ┃ ┣ index.js
+ ┃ ┃ ┃ ┗ style.js
+ ┃ ┃ ┗ SignUp
+ ┃ ┃ ┃ ┣ index.js
+ ┃ ┃ ┃ ┗ style.js
  ┃ ┗ Todo
- ┣ Pages
- ┃ ┣ Login.js
- ┃ ┗ Todo.js
- ┣ Utils
+ ┃ ┃ ┣ index.js
+ ┃ ┃ ┗ style.js
+ ┣ utils
  ┃ ┗ validations.js
  ┣ index.js
  ┣ Root.js
